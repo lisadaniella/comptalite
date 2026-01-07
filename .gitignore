@@ -1,0 +1,21 @@
+# Dépendances (Composer)
+vendor/
+
+# Fichiers de configuration sensibles
+.env
+config/database.php
+
+# Cache / logs
+cache/
+logs/
+
+# Fichiers temporaires PHP
+*.log
+*.tmp
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
